@@ -118,6 +118,3 @@ Traducción, herramientas y pruebas: FuchikomaRed
 
 ## Aviso legal
 Proyecto de aficionados sin ánimo de lucro, no afiliado a Sony Interactive Entertainment, Sugar & Rockets ni Production I.G. No se distribuye ningún contenido con derechos de autor: solo diferencias binarias. Necesitas tu propia copia legal del juego.
-
-## Historial de versiones
-Ver [CHANGELOG.md](CHANGELOG.md).
